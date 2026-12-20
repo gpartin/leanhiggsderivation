@@ -1,0 +1,10 @@
+# Design review
+Use C19Core 256162ba4119650411258c4776638458ad21a481 for the action, equations_of_motion, advance_reverse and potential nonnegativity. Use LeanKleinGordonDerivation 9b1b2a559751765e9b89bbc8450436ecde3aa734 scalar_tangent and derived_waves_solve_KG for the transverse branch. Its real-pair encoding and infinite stencil differ from the finite C19Core types. Compare mass coefficients explicitly. The prior local uniform vacuum audit supplies the bare curvature obstruction. Lensing pulse counterexamples concern other observables. No fitted couplings, changed wells, gauge identifications, external scales, or inferred Higgs identity from KG. Test the uniform route and document incomplete stages. No public discovery result establishes the missing effective doublet.
+
+## Review log
+
+The vacuum calculations adapt the author's earlier local V3.7 vacuum comparison. C19Higgs.stationarity uses the C19Core centered variational identity. The finite first-variation check is compiled from the KG repository's unmodified Bridge/KGBridge.lean with an audit appended in the build directory. The KG project and C19Core use MIT-licensed work by G. D. Partin. Source revisions are in the Lake manifest. No new equation or physical scale was inserted.
+
+The derivative test examines a uniform, real axial change at fixed population. It does not substitute a fitted quartic into the update. The diagnostic is independent of the candidate coupling. The coefficient 15/4 in the small-field expansion about zero does not describe a quartic vacuum at 19. The exact joint expansion also checks imaginary directions and mixed displacements, avoiding a single-axis extrapolation.
+
+The next decision is whether a live background has a stable scalar mode whose kinetic residue and self-interactions agree in one and the same state. The field coordinates are external diagnostics. Wave-based internal observations, fixed-scale continuum refinement and quantum corrections remain open. REPRESENTATION AUDIT INCOMPLETE.

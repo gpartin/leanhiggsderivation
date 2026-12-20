@@ -1,0 +1,15 @@
+name = "LeanHiggsDerivation"
+defaultTargets = ["LeanHiggsDerivation"]
+
+[[lean_lib]]
+name = "LeanHiggsDerivation"
+
+[[require]]
+name = "C19Core"
+git = "https://github.com/gpartin/C19Core.git"
+rev = "256162ba4119650411258c4776638458ad21a481"
+
+[[require]]
+name = "LeanKleinGordonDerivation"
+git = "https://github.com/gpartin/LeanKleinGordonDerivation.git"
+rev = "9b1b2a559751765e9b89bbc8450436ecde3aa734"
