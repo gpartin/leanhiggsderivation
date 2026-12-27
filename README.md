@@ -46,3 +46,5 @@ The free scalar wave equation is a necessary check for a candidate Higgs excitat
 For a tree-level comparison potential b(x²−v²)² plus a constant, the derivatives at its minimum satisfy v U'''(v) = 3 U''(v). At any stationary radial dent 0 < r < 19 with Ψ fixed, V3.7 gives r U'''(r) < 3 U''(r). This excludes matching even if the depth and population are adjustable. Neither proof covers a collective mode in which the matter field responds to the disturbance.
 
 These are native, classical results. There is no internal calibration to GeV, quantization, experimental comparison or identification of χ with the Higgs field. For the comparison theory see the [Particle Data Group review, section 11.2](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-higgs-boson.pdf). See [design notes](DESIGN.md) for scope and provenance.
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
