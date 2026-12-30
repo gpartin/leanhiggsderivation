@@ -7,9 +7,9 @@ name = "LeanHiggsDerivation"
 [[require]]
 name = "C19Core"
 git = "https://github.com/gpartin/C19Core.git"
-rev = "256162ba4119650411258c4776638458ad21a481"
+rev = "6e13055f085dd4d867eaabdab9ec70e44fb68b7c"
 
 [[require]]
 name = "LeanKleinGordonDerivation"
 git = "https://github.com/gpartin/LeanKleinGordonDerivation.git"
-rev = "9b1b2a559751765e9b89bbc8450436ecde3aa734"
+rev = "4b998de2fce96002494dd4073f126c47b00be816"
