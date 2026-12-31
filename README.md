@@ -15,7 +15,7 @@ The verifier builds the library, checks the two project revisions and audits 20 
 
 ## Starting point
 
-The dependency lock pins [C19Core](https://github.com/gpartin/C19Core/tree/256162ba4119650411258c4776638458ad21a481) and [LeanKleinGordonDerivation](https://github.com/gpartin/LeanKleinGordonDerivation/tree/9b1b2a559751765e9b89bbc8450436ecde3aa734). Both fields are complex three-vectors. We use the directed six-face and twelve-edge lattice with weights 2 and 1, the exterior-area energy, the full χ spring and the synchronous centered update. The action specifies χ₀ = 19, B = 1 and κ = 19.
+The dependency lock pins [C19Core](https://github.com/gpartin/C19Core/tree/6e13055f085dd4d867eaabdab9ec70e44fb68b7c) and [LeanKleinGordonDerivation](https://github.com/gpartin/LeanKleinGordonDerivation/tree/4b998de2fce96002494dd4073f126c47b00be816). Both fields are complex three-vectors. We use the directed six-face and twelve-edge lattice with weights 2 and 1, the exterior-area energy, the full χ spring and the synchronous centered update. The action specifies χ₀ = 19, B = 1 and κ = 19.
 
 [Root.lean](LeanHiggsDerivation/Root.lean) applies the imported stationarity theorem for both equations. The theorem 'sameAction' verifies equality of the two C19Core encodings before any restriction. On uniform fields the bond energies vanish and the site energy reduces to
 
